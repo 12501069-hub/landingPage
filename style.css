@@ -1,0 +1,126 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.instrument-serif-regular {
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .instrument-serif-regular-italic {
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: italic;
+  }
+  
+  body{
+    background-color: black;
+    font-family: "Instrument Serif", serif;
+  }
+
+
+  header h1 {
+    color: rgb(248, 211, 109);
+    font-family: "Instrument Serif", serif;
+    margin-left: 45%;
+    margin-top: 30px;
+    
+  }
+  .linha{
+    height: 1px;
+    width: 95%;
+    margin-left: 40px;
+    background-color:rgb(248, 211, 109); ;
+    margin-top: 25px;
+  }
+  .txt1{
+    
+    color: rgb(199, 175, 147);
+    margin-left: 40%;
+    margin-top: 35px;
+  }
+  .txt2{
+    
+    font-size: 51px;
+    color: rgb(255, 255, 255);
+    margin-left: 37%;
+    margin-top: 35px;
+  }
+  .txt2 span{
+    color:rgb(248, 211, 109); ;
+  }
+  .txt3{
+    color:rgb(199, 175, 147); 
+   margin-right: 100px;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  #d2 button{
+    background-color: rgb(197, 138, 11);
+    height: 70px;
+    width: 200px;
+    margin-top: 50px;
+    margin-left: 42%;
+    
+  }
+
+  #d2 img{
+    
+    margin-top: 80px;
+    margin-left: 35%;
+    width: 500px;
+    
+  }
+
+  .txt4 span{
+    color:rgb(248, 211, 109); ;
+  }
+
+  .txt4{
+    color:rgb(255, 255, 255);
+    margin-top: 80px;
+   margin-left: 41%;
+   
+  }
+  .txt5{
+    color:rgb(218, 203, 186);
+    text-align: center;
+    margin-right: 60px;
+    font-size: 20px;
+    margin-top: 20px;
+  }
+
+  .linhab{
+    background-color: white;
+    height: 1px;
+    width: 550px;
+    margin-left: 34%;
+    margin-top: 60px;
+  }
+
+  .txt6{
+    color: rgb(187, 182, 182);
+    margin-top: 15px;
+    margin-left: 35%;
+  }
+  .n{
+    color:rgb(197, 138, 11);
+    margin-left: 33%;
+    font-size: 34px;
+  }
+
+
+
+  footer{
+    background-color: rgb(41, 41, 41);
+    
+  }
+   .txt7 {
+
+      color: rgb(187, 182, 182);
+      padding-top: 40px;
+      text-align: center;
+   }
